@@ -22,7 +22,7 @@ services:
 
   #creating backend instance
   backend:
-    image: lorenzofaccio/backend-arm:0.0.3
+    image: lorenzofaccio/backend-arm:0.1.0
     ports:
       - "24987:8080"
 
@@ -52,7 +52,7 @@ services:
 
   #define frontend services 
   frontend: 
-    image: lorenzofaccio/frontend-arm:0.0.4
+    image: lorenzofaccio/frontend-arm:0.1.0
     ports: 
      - "24991:5173"
 

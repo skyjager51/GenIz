@@ -209,7 +209,7 @@ export const genizApiCalls = {
     },
     
     //create new discussion from pdf
-    createNewDiscussion : async(pdfText, setDiscFlag, selectId, pdfName, setPdfText, setPdfName, setGenerating, setErrorMessage, setErrorText) => {
+    createNewDiscussion : async(pdfText, setDiscFlag, selectId, pdfName, setPdfText, setPdfName, setGenerating, setErrorMessage, setErrorText, setRefreshFlag) => {
         if (pdfText === "") return;
         if (pdfName === "") return;
     
@@ -234,6 +234,7 @@ export const genizApiCalls = {
             console.log(createDiscussion);
     
             setDiscFlag(prev => prev + 1);
+            setRefreshFlag(prev => prev + 1);
             setPdfText("");
             setPdfName("");
     
