@@ -37,6 +37,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
    
     @Override
+    @Transactional
     public ResponseChatListDto saveChat(PostReqChatDto postReqChatDto) {
 
         UserDataDTO currentUser = quizDaoImpl.manageUser(retrieveToken());
@@ -129,6 +130,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public ResponseModelSettingDto manageModelSettings(PostReqModelSetting postReqModelSetting) {
 
         UserDataDTO currentUser = quizDaoImpl.manageUser(retrieveToken());
@@ -166,6 +168,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public void deleteChat(Integer chatId) {
         
         //check if chatId id defined, if not stop execution
@@ -178,6 +181,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public ResponseChatListDto updateChat(PostReqChatDto postReqChatDto) {
         
         //check if the chat id and chat name are defined 
@@ -196,6 +200,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public void deleteDiscussion(Integer discussionId) {
         
         //check if discussion id is defined, if not stop execution
@@ -208,6 +213,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public void saveNewOnlineModelSettings(PostReqOnlineModelDto postReqOnlineModelDto) {
         
         //no strict format requirements
@@ -228,6 +234,7 @@ public class QuizDaoService implements ImplementQuizDaoMethodsInterface{
     }
 
     @Override
+    @Transactional
     public void deleteOnlineModelSettings() {
         
         //no strict format requirements

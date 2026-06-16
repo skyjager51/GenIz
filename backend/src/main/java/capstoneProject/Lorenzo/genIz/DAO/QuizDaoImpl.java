@@ -79,7 +79,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //create a new chat based on the user id and the chat name
     @Override
-    @Transactional
     public ChatDataDto saveChat(UserDataDTO userDataDTO, PostReqChatDto postReqChatDto) {
 
         //find the user based on the userDto
@@ -146,7 +145,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //save the current generated quiz discussion 
     @Override
-    @Transactional
     public DiscussionDataDto saveDiscussion(PostReqDiscussionDto postReqDiscussionDto) {
         
         //retrieve the chat where to save the discussion 
@@ -238,7 +236,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //toggle the switch to tell the application to use the local model or the specified Internet one
     @Override
-    @Transactional
     public UserDataDTO manageModelSettings(UserDataDTO userDataDTO, PostReqModelSetting postReqModelSetting) {
         
         //retrieve the current user
@@ -278,7 +275,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //delete the specified chat
     @Override
-    @Transactional
     public void deleteChat(Integer chatId) {
 
         //retrieve the chat object
@@ -301,7 +297,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //update chatname 
     @Override
-    @Transactional
     public ChatDataDto updateChat(PostReqChatDto postReqChatDto) {
         
         //retrieve the current chat
@@ -331,7 +326,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
 
     //delete the specified discussion
     @Override
-    @Transactional
     public void deleteDiscussion(Integer discussionId) {
 
         //retrieve current discussion 
@@ -353,7 +347,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
     }
 
     @Override
-    @Transactional
     public void saveNewOnlineModelSettings(PostReqOnlineModelDto postReqOnlineModelDto) {
 
         //no control over current user because online model is shared across all users on the same machine 
@@ -408,7 +401,6 @@ public class QuizDaoImpl implements QuizDaoInterface{
     }
 
     @Override
-    @Transactional
     public void deleteOnlineModelSettings() {
         
         //no control over current user because online model is shared across all users on the same machine

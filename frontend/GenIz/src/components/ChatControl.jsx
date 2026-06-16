@@ -190,7 +190,7 @@ function ChatControl({setErrorMessage, setErrorText}){
                     />
 
                     <button className="send-button"
-                        onClick={() => genizApiCalls.createNewDiscussion(pdfText, setDiscFlag, selectId, pdfName, setPdfText, setPdfName, setGenerating, setErrorMessage, setErrorText)}
+                        onClick={() => genizApiCalls.createNewDiscussion(pdfText, setDiscFlag, selectId, pdfName, setPdfText, setPdfName, setGenerating, setErrorMessage, setErrorText, setRefreshFlag)}
                     >{<IoIosSend size='24px' color="#6D28D9"/>}</button>
                 </div>
             </div>
