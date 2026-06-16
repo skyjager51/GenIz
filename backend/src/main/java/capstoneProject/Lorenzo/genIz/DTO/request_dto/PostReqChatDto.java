@@ -4,6 +4,13 @@ public class PostReqChatDto {
     private String chatName;
     private Integer chat_id;
 
+    public PostReqChatDto(){
+    }
+
+    public PostReqChatDto(String chatName) {
+        this.chatName = chatName;
+    }
+
     public String getChatName() {
         return chatName;
     }
